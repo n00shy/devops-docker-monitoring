@@ -1,7 +1,7 @@
 # 🚀 DevOps Project
 
 A full DevOps project including:
-- Frontend (React)
+- Frontend (static HTML served by Nginx)
 - Backend (Node.js)
 - Database (MongoDB)
 - Docker & Docker Compose
@@ -55,7 +55,6 @@ Prometheus
 
 Collects metrics from:
 -Node Exporter (CPU, RAM)
--cAdvisor (Docker containers)
 
 ---
 
@@ -72,7 +71,6 @@ Visual dashboards
 -Full containerized app
 -Reverse proxy with Nginx
 -Real-time monitoring
--Docker containers metrics
 -Clean architecture
 
 ---
